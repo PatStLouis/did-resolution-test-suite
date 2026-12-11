@@ -1,8 +1,8 @@
 import * as chai from 'chai';
 import {addQueryParametersToUrl, cachedFetch, forEachTestCase, resolvers,
-  testedDidMethods} from './helpers.js';
+  testedDidMethods} from '../helpers.js';
 import {checkConformantDidDocument, checkErrorResolutionResult,
-  checkSuccessfulResolutionResult} from './assertions.js';
+  checkSuccessfulResolutionResult} from '../assertions.js';
 import {helpers} from 'mocha-w3c-interop-reporter';
 
 // eslint-disable-next-line no-unused-vars
